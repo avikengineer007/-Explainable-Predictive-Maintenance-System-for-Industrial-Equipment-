@@ -1,0 +1,2 @@
+# -Explainable-Predictive-Maintenance-System-for-Industrial-Equipment-
+Explainable Predictive Maintenance System for industrial equipment using NASA C-MAPSS (RUL) &amp; UCI AI4I 2020 (failure classification). Features XGBoost, LSTM, Isolation Forest, SHAP explanations in plain English, cost-aware risk scoring, FastAPI backend, and a Streamlit dashboard with live replay, CSV upload &amp; PDF reports.
