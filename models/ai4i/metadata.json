@@ -1,0 +1,93 @@
+{
+  "model_version": "v1.0.0",
+  "trained_at": "2026-12-24T14:07:46.997606+00:00",
+  "feature_cols": [
+    "Air_temperature_K",
+    "Process_temperature_K",
+    "Rotational_speed_rpm",
+    "Torque_Nm",
+    "Tool_wear_min",
+    "temp_diff_K",
+    "power_W",
+    "wear_torque_product",
+    "Type_encoded"
+  ],
+  "reference_stats": {
+    "Air_temperature_K": {
+      "mean": -4.932646883541262e-15,
+      "std": 1.000083343751447
+    },
+    "Process_temperature_K": {
+      "mean": 3.1086244689504383e-15,
+      "std": 1.000083343751447
+    },
+    "Rotational_speed_rpm": {
+      "mean": -2.0368891758456205e-16,
+      "std": 1.000083343751447
+    },
+    "Torque_Nm": {
+      "mean": -5.139592455331391e-16,
+      "std": 1.0000833437514471
+    },
+    "Tool_wear_min": {
+      "mean": 6.394884621840901e-17,
+      "std": 1.000083343751447
+    },
+    "temp_diff_K": {
+      "mean": 2.350712217472998e-16,
+      "std": 1.000083343751447
+    },
+    "power_W": {
+      "mean": 2.6290081223123706e-16,
+      "std": 1.0000833437514471
+    },
+    "wear_torque_product": {
+      "mean": 2.3684757858670008e-17,
+      "std": 1.000083343751447
+    },
+    "Type_encoded": {
+      "mean": -3.907985046680551e-17,
+      "std": 1.000083343751447
+    }
+  },
+  "val_metrics": {
+    "logistic_regression": {
+      "precision": 0.1543,
+      "recall": 0.8235,
+      "f1": 0.2599,
+      "pr_auc": 0.4307
+    },
+    "random_forest": {
+      "precision": 0.72,
+      "recall": 0.7941,
+      "f1": 0.7552,
+      "pr_auc": 0.8427
+    },
+    "xgboost": {
+      "precision": 0.7067,
+      "recall": 0.7794,
+      "f1": 0.7413,
+      "pr_auc": 0.8283
+    }
+  },
+  "test_metrics": {
+    "logistic_regression": {
+      "precision": 0.1725,
+      "recall": 0.8676,
+      "f1": 0.2878,
+      "pr_auc": 0.4506
+    },
+    "random_forest": {
+      "precision": 0.7534,
+      "recall": 0.8088,
+      "f1": 0.7801,
+      "pr_auc": 0.8575
+    },
+    "xgboost": {
+      "precision": 0.8235,
+      "recall": 0.8235,
+      "f1": 0.8235,
+      "pr_auc": 0.8751
+    }
+  }
+}
